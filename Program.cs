@@ -3,6 +3,8 @@ using MQTTnet.Protocol;
 using System.Buffers;
 using System.Text;
 
+bool isRunning = true;
+
 try
 {
   var mqttClient = new MqttClientFactory().CreateMqttClient();
@@ -26,11 +28,32 @@ try
     return Task.CompletedTask;
   };
 
+  //konekcija i njeni detalji
   var options = new MqttClientOptionsBuilder()
       .WithClientId("visualstudio-client")
       .WithTcpServer("localhost", 1884)
       .WithCleanSession(false)
       .Build();
+
+  mqttClient.DisconnectedAsync += async e =>
+  {
+    if (!isRunning) return;
+
+    Console.WriteLine();
+    Console.WriteLine($"[{DateTime.Now:HH:mm:ss}] Veza prekinuta. Pokušavam reconnect za 5 sekundi...");
+    await Task.Delay(5000);
+
+    try
+    {
+      await mqttClient.ReconnectAsync();
+      Console.WriteLine($"[{DateTime.Now:HH:mm:ss}] Uspešno reconektovan.");
+    }
+    catch (Exception ex)
+    {
+      Console.WriteLine($"[{DateTime.Now:HH:mm:ss}] Reconnect neuspešan: {ex.Message}");
+    }
+  };
+
 
   await mqttClient.ConnectAsync(options);
   Console.WriteLine("Uspešno povezan na MQTT broker.");
@@ -44,7 +67,7 @@ try
     Console.WriteLine("Topic ne sme biti prazan.");
     return;
   }
-
+  //Broker povezuje subscribe i rešava wild card interno, tj. wildcard matching je implementiran u brokeru
   var subscribeOptions = new MqttClientSubscribeOptionsBuilder()
       .WithTopicFilter(f => f.WithTopic(topic).WithQualityOfServiceLevel(MqttQualityOfServiceLevel.AtLeastOnce))
       .Build();
@@ -58,6 +81,7 @@ try
 
   Console.ReadKey();
 
+  isRunning = false;
   await mqttClient.DisconnectAsync();
   Console.WriteLine();
   Console.WriteLine("Diskonektovan sa brokera.");
