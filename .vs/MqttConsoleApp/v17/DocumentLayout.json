@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\praksa_aleksandar\\Mqtt3Dan\\MqttConsoleApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3965E904-0F6A-80F7-B89E-AFB804E1B836}|MqttConsoleApp.csproj|d:\\praksa_aleksandar\\mqtt3dan\\mqttconsoleapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3965E904-0F6A-80F7-B89E-AFB804E1B836}|MqttConsoleApp.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\praksa_aleksandar\\MqttDemo\\Backend Praksa\\BACKEND_PRAKSA_DAILY_CHECKLIST.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\praksa_aleksandar\\MqttDemo\\Backend Praksa\\BACKEND_PRAKSA_PLAN_2_NEDELJE.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\praksa_aleksandar\\MqttDemo\\Backend Praksa\\BACKEND_PRAKSA_README.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BACKEND_PRAKSA_README.md",
+              "DocumentMoniker": "D:\\praksa_aleksandar\\MqttDemo\\Backend Praksa\\BACKEND_PRAKSA_README.md",
+              "RelativeDocumentMoniker": "..\\..\\MqttDemo\\Backend Praksa\\BACKEND_PRAKSA_README.md",
+              "ToolTip": "D:\\praksa_aleksandar\\MqttDemo\\Backend Praksa\\BACKEND_PRAKSA_README.md",
+              "RelativeToolTip": "..\\..\\MqttDemo\\Backend Praksa\\BACKEND_PRAKSA_README.md",
+              "ViewState": "AgIAAE0BAAAAAAAAAAAAAFMBAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-06-16T12:41:45.137Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BACKEND_PRAKSA_PLAN_2_NEDELJE.md",
+              "DocumentMoniker": "D:\\praksa_aleksandar\\MqttDemo\\Backend Praksa\\BACKEND_PRAKSA_PLAN_2_NEDELJE.md",
+              "RelativeDocumentMoniker": "..\\..\\MqttDemo\\Backend Praksa\\BACKEND_PRAKSA_PLAN_2_NEDELJE.md",
+              "ToolTip": "D:\\praksa_aleksandar\\MqttDemo\\Backend Praksa\\BACKEND_PRAKSA_PLAN_2_NEDELJE.md",
+              "RelativeToolTip": "..\\..\\MqttDemo\\Backend Praksa\\BACKEND_PRAKSA_PLAN_2_NEDELJE.md",
+              "ViewState": "AgIAAJoFAAAAAAAAAAAAAAYGAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-06-16T12:41:45.031Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BACKEND_PRAKSA_DAILY_CHECKLIST.md",
+              "DocumentMoniker": "D:\\praksa_aleksandar\\MqttDemo\\Backend Praksa\\BACKEND_PRAKSA_DAILY_CHECKLIST.md",
+              "RelativeDocumentMoniker": "..\\..\\MqttDemo\\Backend Praksa\\BACKEND_PRAKSA_DAILY_CHECKLIST.md",
+              "ToolTip": "D:\\praksa_aleksandar\\MqttDemo\\Backend Praksa\\BACKEND_PRAKSA_DAILY_CHECKLIST.md",
+              "RelativeToolTip": "..\\..\\MqttDemo\\Backend Praksa\\BACKEND_PRAKSA_DAILY_CHECKLIST.md",
+              "ViewState": "AgIAAKsAAAAAAAAAAAAAALkAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-06-16T12:41:44.728Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\praksa_aleksandar\\Mqtt3Dan\\MqttConsoleApp\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\praksa_aleksandar\\Mqtt3Dan\\MqttConsoleApp\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T12:25:17.358Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

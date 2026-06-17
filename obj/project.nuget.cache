@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "AynknjLCa2o=",
+  "success": true,
+  "projectFilePath": "D:\\praksa_aleksandar\\Mqtt3Dan\\MqttConsoleApp\\MqttConsoleApp.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\indas\\.nuget\\packages\\mqttnet\\5.1.0.1559\\mqttnet.5.1.0.1559.nupkg.sha512"
+  ],
+  "logs": []
+}

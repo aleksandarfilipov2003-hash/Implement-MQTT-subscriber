@@ -1,0 +1,17 @@
+D:\praksa_aleksandar\Mqtt3Dan\MqttConsoleApp\obj\Debug\net8.0\MqttConsoleApp.csproj.AssemblyReference.cache
+D:\praksa_aleksandar\Mqtt3Dan\MqttConsoleApp\obj\Debug\net8.0\MqttConsoleApp.GeneratedMSBuildEditorConfig.editorconfig
+D:\praksa_aleksandar\Mqtt3Dan\MqttConsoleApp\obj\Debug\net8.0\MqttConsoleApp.AssemblyInfoInputs.cache
+D:\praksa_aleksandar\Mqtt3Dan\MqttConsoleApp\obj\Debug\net8.0\MqttConsoleApp.AssemblyInfo.cs
+D:\praksa_aleksandar\Mqtt3Dan\MqttConsoleApp\obj\Debug\net8.0\MqttConsoleApp.csproj.CoreCompileInputs.cache
+D:\praksa_aleksandar\Mqtt3Dan\MqttConsoleApp\bin\Debug\net8.0\MqttConsoleApp.exe
+D:\praksa_aleksandar\Mqtt3Dan\MqttConsoleApp\bin\Debug\net8.0\MqttConsoleApp.deps.json
+D:\praksa_aleksandar\Mqtt3Dan\MqttConsoleApp\bin\Debug\net8.0\MqttConsoleApp.runtimeconfig.json
+D:\praksa_aleksandar\Mqtt3Dan\MqttConsoleApp\bin\Debug\net8.0\MqttConsoleApp.dll
+D:\praksa_aleksandar\Mqtt3Dan\MqttConsoleApp\bin\Debug\net8.0\MqttConsoleApp.pdb
+D:\praksa_aleksandar\Mqtt3Dan\MqttConsoleApp\bin\Debug\net8.0\MQTTnet.dll
+D:\praksa_aleksandar\Mqtt3Dan\MqttConsoleApp\obj\Debug\net8.0\MqttCons.625DA6D8.Up2Date
+D:\praksa_aleksandar\Mqtt3Dan\MqttConsoleApp\obj\Debug\net8.0\MqttConsoleApp.dll
+D:\praksa_aleksandar\Mqtt3Dan\MqttConsoleApp\obj\Debug\net8.0\refint\MqttConsoleApp.dll
+D:\praksa_aleksandar\Mqtt3Dan\MqttConsoleApp\obj\Debug\net8.0\MqttConsoleApp.pdb
+D:\praksa_aleksandar\Mqtt3Dan\MqttConsoleApp\obj\Debug\net8.0\MqttConsoleApp.genruntimeconfig.cache
+D:\praksa_aleksandar\Mqtt3Dan\MqttConsoleApp\obj\Debug\net8.0\ref\MqttConsoleApp.dll
